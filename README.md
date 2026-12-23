@@ -13,8 +13,8 @@ at the root so they're easy to re-sort into your own asset folder if you want.
 | `services/index.html` | `/services/` | Services |
 | `projects/index.html` | `/projects/` | Projects (SEO process, case examples, FAQ) |
 | `resume/index.html` | `/resume/` | Resume (with PDF download) |
-| `contact/index.html` | `/contact/` | Contact form |
-| `thank-you/index.html` | `/thank-you/` | Shown after a contact form submission (noindex) |
+| `contact/index.html` | `/contact/` | Contact details and email button |
+| `thank-you/index.html` | `/thank-you/` | Not linked at the moment, kept for a future contact form (noindex) |
 | `404.html` | — | Custom "page not found" (noindex), must stay at the root for GitHub Pages |
 
 Each inner page lives in its own folder as `index.html`, which is what gives you
@@ -76,24 +76,11 @@ structured data validates once the domain is live.
 
 GitHub Pages will redeploy automatically within a minute or two.
 
-## 2. Make the contact form actually work (2 minutes, one time)
+## 2. Contact page
 
-The form on `/contact/` uses Formspree, a free service that lets static
-sites like GitHub Pages receive form submissions by email with no backend
-needed.
-
-1. Go to formspree.io and sign up free.
-2. Create a new form. It will give you a form endpoint like:
-   `https://formspree.io/f/abcd1234`
-3. Open `contact/index.html`, find this line near the top of the `<form>` tag:
-   ```html
-   <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-   ```
-4. Replace `YOUR_FORM_ID` with your real ID from Formspree.
-5. Commit the change.
-
-Until you do this, the form will show a Formspree error on submit instead of
-sending you an email, so this step matters.
+`/contact/` uses an email button (`mailto:`) and an "Open in Gmail" link, both
+with the subject and prompts filled in. No form service is needed. If you change
+your email address, update it in `contact/index.html` and in every page footer.
 
 ## 3. Optional next steps
 

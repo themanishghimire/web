@@ -83,63 +83,19 @@
     </div>
 
     <div class="form-card">
-      <!--
-        This form uses Formspree (https://formspree.io), a free service that lets
-        static sites (like GitHub Pages) receive form submissions via email, with
-        no backend server needed.
-
-        SETUP (one-time, ~2 minutes):
-        1. Go to https://formspree.io and sign up free with your email.
-        2. Create a new form, it gives you an endpoint like:
-           https://formspree.io/f/abcd1234
-        3. Replace "YOUR_FORM_ID" below with that ID.
-        4. Done, submissions will arrive in your email, and visitors will be
-           redirected to /thank-you/ automatically.
-      -->
-      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <input type="hidden" name="_next" value="https://ghimiremanish.com.np/thank-you/">
-        <input type="hidden" name="_subject" value="New enquiry from ghimiremanish.com.np">
-
-        <div class="two-col">
-          <div class="field">
-            <label for="firstName">First Name</label>
-            <input type="text" id="firstName" name="First Name" required>
-          </div>
-          <div class="field">
-            <label for="lastName">Last Name</label>
-            <input type="text" id="lastName" name="Last Name" required>
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="Email" required>
-        </div>
-
-        <div class="field">
-          <label for="service">What do you need help with?</label>
-          <select id="service" name="Service Interested">
-            <option>Free SEO Audit</option>
-            <option>Technical SEO</option>
-            <option>Local SEO</option>
-            <option>Content Strategy / Topical Authority</option>
-            <option>Full SEO Strategy</option>
-            <option>Something else</option>
-          </select>
-        </div>
-
-        <div class="field">
-          <label for="website">Website URL</label>
-          <input type="url" id="website" name="Website" placeholder="https://">
-        </div>
-
-        <div class="field">
-          <label for="message">Message</label>
-          <textarea id="message" name="Message" required placeholder="Tell me a bit about your project and goals..."></textarea>
-        </div>
-
-        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message</button>
-      </form>
+      <h2 style="font-size:24px; margin-bottom:12px;">Email me about your website</h2>
+      <p style="color:var(--muted); margin-bottom:20px;">The button opens an email with a few prompts already filled in. Add your details and press send.</p>
+      <p style="color:var(--navy); font-weight:600; margin-bottom:12px;">It helps if you include:</p>
+      <ul class="check-list" style="margin-bottom:26px;">
+        <li>Your website address</li>
+        <li>What you need help with, such as a free audit, technical SEO, local SEO, or content</li>
+        <li>Your main goal, such as more enquiries, more sales, or recovering lost traffic</li>
+      </ul>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="mailto:mnshghimire316@gmail.com?subject=SEO%20enquiry%20from%20your%20website&amp;body=Hi%20Manish%2C%0D%0A%0D%0AMy%20website%3A%20%0D%0AWhat%20I%20need%20help%20with%3A%20%0D%0AMy%20main%20goal%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" class="btn btn-primary">Send an Email</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mnshghimire316%40gmail.com&amp;su=SEO%20enquiry%20from%20your%20website&amp;body=Hi%20Manish%2C%0D%0A%0D%0AMy%20website%3A%20%0D%0AWhat%20I%20need%20help%20with%3A%20%0D%0AMy%20main%20goal%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" class="btn btn-outline" target="_blank" rel="noopener">Open in Gmail</a>
+      </div>
+      <p style="color:var(--muted); font-size:14.5px; margin-top:22px;">Prefer to write it yourself? Send it to <a href="mailto:mnshghimire316@gmail.com" class="text-link">mnshghimire316@gmail.com</a>.</p>
     </div>
   </div>
 </section>
