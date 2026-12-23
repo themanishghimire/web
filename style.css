@@ -75,9 +75,9 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--navy); line-heig
 .nav-links a:hover, .nav-links a.active { color: var(--white); }
 .nav-links a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: var(--amber); border-radius: 2px; }
 .nav-cta { margin-left: 8px; padding: 10px 20px !important; background: var(--amber); color: var(--navy) !important; border-radius: 24px; font-weight: 600 !important; }
-.nav-toggle { display: none; background: none; border: none; color: var(--white); font-size: 24px; cursor: pointer; }
+.nav-toggle { display: none; background: none; border: none; color: var(--white); font-size: 24px; line-height: 1; padding: 10px; margin-right: -10px; cursor: pointer; }
 
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   .nav-toggle { display: block; }
   .nav-links { position: absolute; top: 76px; left: 0; right: 0; background: var(--navy); flex-direction: column; align-items: flex-start; gap: 0; padding: 8px 32px 20px; display: none; border-bottom: 1px solid rgba(255,255,255,0.08); }
   .nav-links.open { display: flex; }
@@ -227,7 +227,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--navy); line-heig
 .data-table td { color: var(--muted); }
 .data-table tbody tr:last-child th, .data-table tbody tr:last-child td { border-bottom: none; }
 .price { font-family: var(--font-mono); font-weight: 600; font-size: 16px; color: var(--blue); margin-bottom: 12px; }
-.price span { font-size: 13px; color: var(--muted); }
+.price span { white-space: nowrap; font-size: 13px; color: var(--muted); }
 .check-list { list-style: none; max-width: 760px; }
 .check-list li { position: relative; padding-left: 28px; margin-bottom: 12px; color: var(--muted); font-size: 15.5px; }
 .check-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
@@ -243,3 +243,19 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--navy); line-heig
 .faq h3 { font-size: 16.5px; line-height: 1.4; }
 .faq p { color: var(--muted); font-size: 15.5px; padding: 0 24px 22px; }
 #cost, #faq, #what-is-semantic-seo { scroll-margin-top: 76px; }
+
+@media (max-width: 860px) {
+  .stack-mobile > div > img { max-width: 320px; margin-left: auto; margin-right: auto; }
+}
+/* Phones: show each table row as a block so no column is hidden off-screen */
+@media (max-width: 640px) {
+  .data-table { min-width: 0; }
+  .data-table, .data-table tbody, .data-table tr, .data-table tbody th, .data-table td { display: block; width: 100%; }
+  .data-table thead { display: none; }
+  .data-table tr { padding: 18px 20px; border-bottom: 1px solid var(--border); }
+  .data-table tbody tr:last-child { border-bottom: none; }
+  .data-table tbody th, .data-table td { padding: 0; border-bottom: none; }
+  .data-table tbody th { font-size: 16px; }
+  .data-table td { margin-top: 10px; }
+  .data-table td::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 600; color: var(--blue); }
+}
