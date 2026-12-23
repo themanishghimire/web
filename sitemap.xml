@@ -2,32 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ghimiremanish.com.np/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://ghimiremanish.com.np/about/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://ghimiremanish.com.np/services/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://ghimiremanish.com.np/projects/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/blog/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/blog/how-to-create-a-topical-map/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/blog/entity-seo-vs-keyword-seo/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/blog/how-to-get-cited-in-ai-search/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/seo-audit-checklist/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/tools/serp-snippet-preview/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/industries/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://ghimiremanish.com.np/resume/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://ghimiremanish.com.np/contact/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ghimiremanish.com.np/privacy-policy/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
