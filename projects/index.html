@@ -17,16 +17,13 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=54103f99">
+<link rel="stylesheet" href="/style.css?v=bbf69304">
 <style>
   .process-step { display: flex; gap: 22px; margin-bottom: 40px; }
   .process-num { font-family: var(--font-mono); font-size: 15px; font-weight: 700; color: var(--white); background: var(--blue); width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .process-step h3 { font-size: 19px; margin-bottom: 8px; }
   .process-step p { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
   .project-meta { font-family: var(--font-mono); font-size: 12.5px; color: var(--blue); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 6px; }
-  .faq-item { border-bottom: 1px solid var(--border); padding: 22px 0; }
-  .faq-item h3 { font-size: 17px; margin-bottom: 8px; }
-  .faq-item p { color: var(--muted); font-size: 15px; }
 </style>
 </head>
 <body>
@@ -201,24 +198,26 @@
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
+<section class="section" id="faq">
+  <div class="wrap faq-wrap">
     <div class="section-head">
       <div class="eyebrow"><span class="node-dot"></span> FAQ</div>
       <h2>Frequently asked questions</h2>
     </div>
 
-    <div class="faq-item">
-      <h3>Which industries have you worked with?</h3>
-      <p>I have managed SEO projects across legal, SaaS, eCommerce, home services, finance, education, healthcare, real estate, logistics, hospitality, human resources, and other industries.</p>
-    </div>
-    <div class="faq-item">
-      <h3>What types of SEO do you specialize in?</h3>
-      <p>My work combines Technical SEO, Semantic SEO, Local SEO, On-Page SEO, Content Strategy, Information Architecture, and Topical Authority to improve long-term organic search performance.</p>
-    </div>
-    <div class="faq-item" style="border-bottom:none;">
-      <h3>Do you work with both local and national businesses?</h3>
-      <p>Yes. I have worked on projects ranging from local service businesses focused on Google Business Profile visibility to national eCommerce and SaaS websites requiring technical SEO, scalable content strategies, and semantic optimization.</p>
+    <div class="faq-list">
+      <details class="faq">
+        <summary><h3>Which industries have you worked with?</h3></summary>
+        <p>I have managed SEO projects across legal, SaaS, eCommerce, home services, finance, education, healthcare, real estate, logistics, hospitality, human resources, and other industries.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>What types of SEO do you specialize in?</h3></summary>
+        <p>My work combines Technical SEO, Semantic SEO, Local SEO, On-Page SEO, Content Strategy, Information Architecture, and Topical Authority to improve long-term organic search performance.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Do you work with both local and national businesses?</h3></summary>
+        <p>Yes. I have worked on projects ranging from local service businesses focused on Google Business Profile visibility to national eCommerce and SaaS websites requiring technical SEO, scalable content strategies, and semantic optimization.</p>
+      </details>
     </div>
   </div>
 </section>
