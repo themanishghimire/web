@@ -25,23 +25,135 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Manish Ghimire, SEO Specialist",
-  "url": "https://ghimiremanish.com.np/",
-  "image": "https://ghimiremanish.com.np/manish.jpg",
-  "description": "SEO Specialist providing semantic SEO, technical audits, local SEO, and topical authority content strategy for businesses across 20+ industries.",
-  "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressCountry": "NP" },
-  "founder": {
-    "@type": "Person",
-    "name": "Manish Ghimire",
-    "jobTitle": "SEO Specialist",
-    "url": "https://ghimiremanish.com.np/about/",
-    "sameAs": [
-      "https://linkedin.com/in/themanishghimire",
-      "https://github.com/themanishghimire"
-    ],
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tribhuwan University" }
-  }
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://ghimiremanish.com.np/#service",
+      "name": "Manish Ghimire, SEO Specialist",
+      "url": "https://ghimiremanish.com.np/",
+      "image": "https://ghimiremanish.com.np/manish.jpg",
+      "description": "SEO Specialist providing semantic SEO, technical audits, local SEO, and topical authority content strategy for businesses across 20+ industries.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kathmandu",
+        "addressCountry": "NP"
+      },
+      "founder": {
+        "@id": "https://ghimiremanish.com.np/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ghimiremanish.com.np/#person",
+      "name": "Manish Ghimire",
+      "jobTitle": "Senior SEO Specialist",
+      "url": "https://ghimiremanish.com.np/about/",
+      "image": "https://ghimiremanish.com.np/manish.jpg",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Outpace"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kathmandu",
+        "addressCountry": "NP"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Tribhuvan University"
+      },
+      "knowsAbout": [
+        "Semantic SEO",
+        "Technical SEO",
+        "Topical authority",
+        "Local SEO",
+        "Structured data",
+        "AI search optimization"
+      ],
+      "sameAs": [
+        "https://linkedin.com/in/themanishghimire",
+        "https://github.com/themanishghimire"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ghimiremanish.com.np/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is semantic SEO in simple words?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Semantic SEO means writing and organizing a website around topics and meaning instead of single keywords. You explain a subject fully, connect related pages, and make it clear who you are and what you offer. That helps Google match your pages to many related searches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does semantic SEO cost in Nepal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most published prices in Nepal sit between NPR 25,000 and NPR 200,000 per month, and a one-time audit usually costs NPR 15,000 to NPR 50,000. The size of your site, your competition, and how much content you need decide where you land. See the cost breakdown above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does semantic SEO take to show results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plan for 4 to 12 months. Technical fixes can show up within weeks, but topical authority takes longer because Google has to crawl, index, and compare a whole group of pages. New sites and competitive niches sit at the slower end."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is keyword research still needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Keywords show how people describe their problem. The difference is what happens next: I group them by intent and topic, so one strong page answers a set of related searches instead of ten thin pages competing with each other."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an entity in SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An entity is a specific person, place, business, product, or idea that a search engine can tell apart from others. \"Kathmandu\" is an entity, and so is your company. Clear facts, consistent naming, and schema markup help Google recognize yours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is topical authority?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Topical authority is the trust a site earns by covering one subject thoroughly and accurately. A plumbing site that explains costs, repairs, materials, and local services in connected pages has a stronger case than one with a single service page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will semantic SEO help me appear in ChatGPT and Google AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can improve your chances, but nobody can promise a citation. AI search tools tend to draw on pages that answer a question directly and state facts clearly. Those are the same habits semantic SEO builds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you guarantee a number one ranking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and you should be careful with anyone who does. Google itself says nobody can guarantee a first-place ranking. What I can commit to is clear priorities, honest reporting, and work you can check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with clients outside Nepal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I'm based in Kathmandu and work remotely, including with teams in the United States. Calls, reporting, and project updates all happen online."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -115,7 +227,47 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="what-is-semantic-seo">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> THE BASICS</div>
+      <h2>What is semantic SEO?</h2>
+      <p class="answer">Semantic SEO is the practice of building a website around topics, entities, and search intent, so search engines understand what your pages mean and not just which words they contain.</p>
+      <p>Take a roofing company. A keyword approach repeats "roof repair" on one page. A semantic approach also explains leak causes, materials, costs, and service areas, then links those pages together. Google gets the full picture, and so does the customer.</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="card">
+        <h3>Entities</h3>
+        <p>The people, places, services, and products your site is about, described clearly enough that they can't be confused with anything else.</p>
+      </div>
+      <div class="card">
+        <h3>Relationships</h3>
+        <p>How those things connect. Internal links, page structure, and schema markup show which page supports which.</p>
+      </div>
+      <div class="card">
+        <h3>Search intent</h3>
+        <p>What the person wants when they search: an answer, a comparison, a price, or someone to call. Each page should do one of those jobs well.</p>
+      </div>
+    </div>
+
+    <h3 class="sub-head">How is semantic SEO different from traditional SEO?</h3>
+    <p class="sub-text">Traditional SEO usually starts with a keyword and builds one page for it. Semantic SEO starts with the topic and plans every page it needs.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Traditional SEO compared with semantic SEO">
+      <table class="data-table">
+        <thead><tr><th scope="col">What changes</th><th scope="col">Traditional SEO</th><th scope="col">Semantic SEO</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Starting point</th><td>A list of keywords</td><td>A topic and the questions around it</td></tr>
+          <tr><th scope="row">Page planning</th><td>One page per keyword</td><td>One page per search intent</td></tr>
+          <tr><th scope="row">Internal links</th><td>Added after publishing</td><td>Planned before writing</td></tr>
+          <tr><th scope="row">Content goal</th><td>Mention the right phrases</td><td>Answer the question completely</td></tr>
+          <tr><th scope="row">Measured by</th><td>Single keyword positions</td><td>Growth across a whole topic</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow"><span class="node-dot"></span> APPROACH</div>
@@ -157,6 +309,24 @@
   </div>
 </section>
 
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> COMMON PROBLEMS</div>
+      <h2>Which problems does semantic SEO solve?</h2>
+      <p>It helps most when a site has content but Google doesn't seem to trust it, index it, or show it for the right searches. If one of these sounds familiar, that's where I'd start looking.</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="card"><h3>Pages that won't get indexed</h3><p>I check for crawl blocks, duplicates, weak internal links, and thin content, then fix the cause before asking Google to look again.</p></div>
+      <div class="card"><h3>Pages competing with each other</h3><p>When several pages chase the same search, I merge, redirect, or refocus them so one clear page can rank.</p></div>
+      <div class="card"><h3>Traffic but no enquiries</h3><p>Visitors may be arriving with the wrong intent. I match pages to what buyers search for and make the next step obvious.</p></div>
+      <div class="card"><h3>Stuck on page two</h3><p>Often the page is fine but the topic around it is thin. Supporting pages and better links give it something to stand on.</p></div>
+      <div class="card"><h3>Missing from AI answers</h3><p>I put direct answers, clear facts, and matching schema where search engines and AI tools can read them easily.</p></div>
+      <div class="card"><h3>Invisible in local search</h3><p>I line up your Google Business Profile, service pages, and location pages so they all tell the same story.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="section alt">
   <div class="wrap">
     <div class="section-head">
@@ -179,24 +349,130 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow"><span class="node-dot"></span> EXPERIENCE</div>
-      <h2>Recent work</h2>
-      <p>A snapshot of what I've been doing at RankMeTop.</p>
+      <h2>Where I've worked</h2>
+      <p>From SEO intern to senior specialist, with client work across eCommerce, SaaS, and local services.</p>
     </div>
     <div class="grid cols-3">
       <div class="card">
-        <h3>SEO Team Lead</h3>
-        <p>Leading a team managing 25+ projects across eCommerce and service niches, owning strategy and reporting.</p>
+        <h3>Senior SEO Specialist, Outpace</h3>
+        <p>October 2026 to present. On-page SEO, content optimization, search intent research, and schema markup for a US-based team.</p>
       </div>
       <div class="card">
-        <h3>Technical Audits</h3>
-        <p>Resolving crawlability, indexing and Core Web Vitals issues to improve overall site health.</p>
+        <h3>SEO Lead, TradeOps Consulting</h3>
+        <p>August to September 2026. Led technical, on-page, off-page, and semantic SEO across multiple projects.</p>
       </div>
       <div class="card">
-        <h3>Local &amp; GBP Optimization</h3>
-        <p>Optimizing Google Business Profiles and map-pack rankings for local service businesses.</p>
+        <h3>SEO Team Lead, RankMeTop</h3>
+        <p>July 2024 to July 2026. Started as an intern and went on to lead a team managing 25+ projects.</p>
       </div>
     </div>
     <p class="mt-lg"><a href="/projects/" class="btn btn-outline">View selected projects</a></p>
+  </div>
+</section>
+
+<section class="section alt" id="cost">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> PRICING</div>
+      <h2>How much does semantic SEO cost in Nepal?</h2>
+      <p class="answer">Expect roughly NPR 25,000 to NPR 200,000 per month for ongoing work, or NPR 15,000 to NPR 50,000 for a one-time audit.</p>
+      <p>These are typical market ranges based on prices published by providers in Nepal, checked in December 2026. They are not a quote from me. Yours depends on the site.</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="card price-card">
+        <h3>One-time audit</h3>
+        <div class="price">NPR 15,000 to 50,000</div>
+        <p>A full check of technical health, content, and competitors, with a prioritized list of fixes. A good fit if you have someone to do the work.</p>
+      </div>
+      <div class="card price-card">
+        <h3>Local or small site</h3>
+        <div class="price">NPR 25,000 to 60,000 <span>/ month</span></div>
+        <p>Ongoing on-page work, Google Business Profile, a small topical map, and monthly reporting for one main service or city.</p>
+      </div>
+      <div class="card price-card">
+        <h3>Competitive or large site</h3>
+        <div class="price">NPR 60,000 to 200,000 <span>/ month</span></div>
+        <p>Larger topical maps, regular content, technical work, and link building for eCommerce, SaaS, or international markets.</p>
+      </div>
+    </div>
+    <h3 class="sub-head">What changes the price?</h3>
+    <ul class="check-list">
+      <li><strong>Site size:</strong> a 20-page site takes far less work than a store with 5,000 products.</li>
+      <li><strong>Competition:</strong> ranking in one Nepali city is easier than ranking across the United States.</li>
+      <li><strong>Content:</strong> writing new pages costs more than improving the ones you have.</li>
+      <li><strong>Current condition:</strong> old penalties, slow templates, or a messy migration add time up front.</li>
+    </ul>
+    <p class="mt-lg"><a href="/contact/" class="btn btn-outline">Ask for a quote</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> BEFORE YOU HIRE</div>
+      <h2>How do you choose an SEO specialist in Nepal?</h2>
+      <p>Pick someone who can explain what they'll do, why it matters, and how you'll know it worked. These five questions make that easy to test, whether you hire me or someone else.</p>
+    </div>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Questions to ask an SEO specialist">
+      <table class="data-table">
+        <thead><tr><th scope="col">Ask this</th><th scope="col">Good answer</th><th scope="col">Walk away if</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">What would you fix first?</th><td>They look at your site before answering</td><td>Every client gets the same package</td></tr>
+          <tr><th scope="row">Can you guarantee rankings?</th><td>No, followed by a realistic range</td><td>They promise first place by a set date</td></tr>
+          <tr><th scope="row">Who owns the accounts?</th><td>You own Search Console, Analytics, and your Business Profile</td><td>Everything sits under their login</td></tr>
+          <tr><th scope="row">How do you build links?</th><td>They name the methods and show examples</td><td>They sell links by the hundred</td></tr>
+          <tr><th scope="row">What will reports show?</th><td>Clicks, enquiries, work done, and next steps</td><td>Only a list of keyword positions</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> FAQ</div>
+      <h2>Semantic SEO questions, answered</h2>
+      <p>Short answers to what people usually ask before we start.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq">
+        <summary><h3>What is semantic SEO in simple words?</h3></summary>
+        <p>Semantic SEO means writing and organizing a website around topics and meaning instead of single keywords. You explain a subject fully, connect related pages, and make it clear who you are and what you offer. That helps Google match your pages to many related searches.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>How much does semantic SEO cost in Nepal?</h3></summary>
+        <p>Most published prices in Nepal sit between NPR 25,000 and NPR 200,000 per month, and a one-time audit usually costs NPR 15,000 to NPR 50,000. The size of your site, your competition, and how much content you need decide where you land. See the <a href="#cost">cost breakdown</a> above.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>How long does semantic SEO take to show results?</h3></summary>
+        <p>Plan for 4 to 12 months. Technical fixes can show up within weeks, but topical authority takes longer because Google has to crawl, index, and compare a whole group of pages. New sites and competitive niches sit at the slower end.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Is keyword research still needed?</h3></summary>
+        <p>Yes. Keywords show how people describe their problem. The difference is what happens next: I group them by intent and topic, so one strong page answers a set of related searches instead of ten thin pages competing with each other.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>What is an entity in SEO?</h3></summary>
+        <p>An entity is a specific person, place, business, product, or idea that a search engine can tell apart from others. "Kathmandu" is an entity, and so is your company. Clear facts, consistent naming, and schema markup help Google recognize yours.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>What is topical authority?</h3></summary>
+        <p>Topical authority is the trust a site earns by covering one subject thoroughly and accurately. A plumbing site that explains costs, repairs, materials, and local services in connected pages has a stronger case than one with a single service page.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Will semantic SEO help me appear in ChatGPT and Google AI Overviews?</h3></summary>
+        <p>It can improve your chances, but nobody can promise a citation. AI search tools tend to draw on pages that answer a question directly and state facts clearly. Those are the same habits semantic SEO builds.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Can you guarantee a number one ranking?</h3></summary>
+        <p>No, and you should be careful with anyone who does. Google itself says nobody can guarantee a first-place ranking. What I can commit to is clear priorities, honest reporting, and work you can check.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Do you work with clients outside Nepal?</h3></summary>
+        <p>Yes. I'm based in Kathmandu and work remotely, including with teams in the United States. Calls, reporting, and project updates all happen online.</p>
+      </details>
+    </div>
   </div>
 </section>
 

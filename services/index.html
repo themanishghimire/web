@@ -21,24 +21,125 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Search Engine Optimization",
-  "provider": { "@type": "Person", "name": "Manish Ghimire" },
-  "areaServed": "Worldwide",
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "SEO Services",
-    "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO Audit" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical SEO" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Keyword & Competitor Research" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "On-Page SEO" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local SEO" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Topical Authority & Content Strategy" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Programmatic SEO" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Search Optimization (GEO & AEO)" } }
-    ]
-  }
+  "@graph": [
+    {
+      "@type": "Service",
+      "serviceType": "Search Engine Optimization",
+      "provider": {
+        "@type": "Person",
+        "name": "Manish Ghimire"
+      },
+      "areaServed": "Worldwide",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "SEO Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "SEO Audit"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Technical SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Keyword & Competitor Research"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "On-Page SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Topical Authority & Content Strategy"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Programmatic SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Search Optimization (GEO & AEO)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ghimiremanish.com.np/services/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What do I get in the free SEO audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A short review of your site's main technical, content, and visibility issues, with the fixes I'd do first. It isn't a full audit, but it's enough to see where the real problem is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a one-time audit or monthly SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose a one-time audit if you have a developer or writer who can act on it. Choose monthly SEO if you need someone to do the work, publish content, and keep adjusting as results come in."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you write the content too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I plan it and optimize it: topical maps, briefs, headings, internal links, and on-page edits. Full article writing can be done by your team or added to the project scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you fix a site that lost traffic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes, but the cause comes first. I compare the date of the drop with site changes, Google updates, and Search Console data before changing anything. Some traffic comes back, and some was never the right traffic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I keep ownership of my accounts and content?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Your website, Search Console, Analytics, Business Profile, and content stay yours. I only need access while we're working together."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -152,6 +253,83 @@
         <h3>Local SEO &amp; Outreach</h3>
         <p>BrightLocal, Google Business Profile, Snov.io</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> TIMELINE</div>
+      <h2>What happens in the first 90 days?</h2>
+      <p>The first month finds the problems, the second fixes the biggest ones, and the third builds on what's working. The exact order changes with the site.</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="card"><div class="price">Days 1 to 30</div><h3>Find out what's wrong</h3><p>Access and tracking checks, a technical crawl, Search Console review, competitor research, and a list of priorities we agree on.</p></div>
+      <div class="card"><div class="price">Days 31 to 60</div><h3>Fix what's blocking you</h3><p>Indexing issues, titles, internal links, and schema first. Alongside that, I build the topical map and the first content briefs.</p></div>
+      <div class="card"><div class="price">Days 61 to 90</div><h3>Build and measure</h3><p>New and improved pages go live, early movement gets reviewed, and the next quarter is planned from real data.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> FIT</div>
+      <h2>Is this right for your business?</h2>
+      <p>SEO works best when there's time for it to grow. Here's an honest look at both sides.</p>
+    </div>
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>A good fit if</h3>
+        <ul class="check-list">
+          <li>Customers already search for what you sell</li>
+          <li>You can give it at least four to six months</li>
+          <li>Someone can approve content and site changes</li>
+          <li>You care about enquiries and sales, not only rankings</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Probably not a fit if</h3>
+        <ul class="check-list no">
+          <li>You need leads this week, where paid ads make more sense</li>
+          <li>You want a guaranteed first-place ranking</li>
+          <li>Nobody can edit the website</li>
+          <li>You want bulk links or mass-produced pages</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="node-dot"></span> FAQ</div>
+      <h2>Questions about working together</h2>
+      <p>Looking for prices? See <a href="/#cost" class="text-link">how much semantic SEO costs in Nepal</a>.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq">
+        <summary><h3>What do I get in the free SEO audit?</h3></summary>
+        <p>A short review of your site's main technical, content, and visibility issues, with the fixes I'd do first. It isn't a full audit, but it's enough to see where the real problem is.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Do I need a one-time audit or monthly SEO?</h3></summary>
+        <p>Choose a one-time audit if you have a developer or writer who can act on it. Choose monthly SEO if you need someone to do the work, publish content, and keep adjusting as results come in.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Do you write the content too?</h3></summary>
+        <p>I plan it and optimize it: topical maps, briefs, headings, internal links, and on-page edits. Full article writing can be done by your team or added to the project scope.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Can you fix a site that lost traffic?</h3></summary>
+        <p>Often, yes, but the cause comes first. I compare the date of the drop with site changes, Google updates, and Search Console data before changing anything. Some traffic comes back, and some was never the right traffic.</p>
+      </details>
+      <details class="faq">
+        <summary><h3>Do I keep ownership of my accounts and content?</h3></summary>
+        <p>Yes. Your website, Search Console, Analytics, Business Profile, and content stay yours. I only need access while we're working together.</p>
+      </details>
     </div>
   </div>
 </section>
