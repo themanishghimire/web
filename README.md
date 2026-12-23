@@ -93,6 +93,9 @@ your email address, update it in `contact/index.html` and in every page footer.
 
 ## Notes
 
+- **After editing `style.css`, change the `?v=...` value** in the stylesheet
+  link on every HTML page. Browsers save the file for hours, so without a new
+  value returning visitors see new pages with the old styles.
 - Fonts (Poppins + JetBrains Mono) load from Google Fonts via `<link>` tags,
   no build step needed.
 - All pages are fully responsive (mobile nav collapses to a hamburger menu
