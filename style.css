@@ -328,7 +328,7 @@ p, li { text-wrap: pretty; }
 .progress-box { position: sticky; top: 88px; z-index: 5; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; box-shadow: var(--shadow); }
 .progress-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .progress-actions { display: flex; gap: 8px; }
-.mini-btn { font: 600 13.5px var(--font-display); color: var(--blue); background: var(--white); border: 1px solid var(--blue); border-radius: 20px; padding: 7px 14px; cursor: pointer; }
+.mini-btn { min-height: 44px; font: 600 13.5px var(--font-display); color: var(--blue); background: var(--white); border: 1px solid var(--blue); border-radius: 20px; padding: 7px 14px; cursor: pointer; }
 .checks { display: grid; gap: 10px; }
 .check-row { display: flex; gap: 14px; align-items: flex-start; border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; line-height: 1.5; cursor: pointer; }
 .check-row input { width: 20px; height: 20px; margin-top: 2px; flex-shrink: 0; accent-color: var(--blue); }
