@@ -1,0 +1,37 @@
+name: Release weekly guide
+
+on:
+  schedule:
+    - cron: '20 3 * * *' # 09:05 in Nepal. Checks daily, releases only when a guide is due.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: release-guide
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Release the next guide if it is due
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          before=$(git rev-parse HEAD)
+          bash .github/release.sh
+          git push origin HEAD:main
+          if [ "$before" != "$(git rev-parse HEAD)" ]; then echo "released=yes" >> "$GITHUB_ENV"; fi
+      - name: Rebuild the site
+        if: env.released == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

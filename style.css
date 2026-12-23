@@ -407,7 +407,7 @@ p, li { text-wrap: pretty; }
 .cover .p + .l { stroke: var(--navy); opacity: 1; }
 .cover .g { fill: var(--white); font: 700 30px var(--font-display); text-anchor: middle; }
 .path { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
-.path li:first-child { grid-column: 1 / -1; }
+.path li:first-child, .path li:last-child:nth-child(even) { grid-column: 1 / -1; }
 .path-item { display: grid; grid-template-columns: 190px 1fr; height: 100%; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--white); transition: border-color 0.18s ease, box-shadow 0.18s ease; }
 .path-item:hover, .path-item:focus-visible { border-color: var(--blue); box-shadow: var(--shadow); }
 .path-cover { display: flex; align-items: center; background: var(--navy-2); padding: 18px; }
