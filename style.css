@@ -345,3 +345,16 @@ p, li { text-wrap: pretty; }
 .serp-desc { font-size: 14px; line-height: 1.58; color: #4d5156; }
 @media (max-width: 860px) { .tool-grid { grid-template-columns: 1fr; } }
 @media print { .site-nav, .site-footer, .cta-band, .progress-actions { display: none; } .progress-box { position: static; } }
+
+/* Official profiles list */
+.profile-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.profile-links a { display: block; height: 100%; padding: 16px 20px; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); transition: border-color 0.18s ease, box-shadow 0.18s ease; }
+.profile-links a:hover, .profile-links a:focus-visible { border-color: var(--blue); box-shadow: var(--shadow); }
+.profile-links strong { display: block; color: var(--navy); font-family: var(--font-display); font-weight: 600; font-size: 16px; }
+.profile-links span { color: var(--muted); font-size: 14px; }
+@media (max-width: 600px) {
+  .profile-links { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .profile-links a { padding: 14px; }
+  .profile-links strong { font-size: 15px; }
+  .profile-links span { font-size: 13px; }
+}
