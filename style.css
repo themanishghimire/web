@@ -486,7 +486,9 @@ p, li { text-wrap: pretty; }
 .wa-float:focus-visible { outline: 3px solid #2f65b8; outline-offset: 3px; }
 .site-footer { padding-bottom: 90px; }
 @media (max-width: 860px) {
-  .wa-float { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+  .wa-float { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 56px; height: 56px; padding: 0; justify-content: center; }
+  .wa-float svg { width: 30px; height: 30px; }
+  .wa-float span { display: none; }
   .site-footer { padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
 }
 @media print { .wa-float { display: none; } }
